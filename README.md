@@ -357,11 +357,6 @@ This project is designed to fit into a larger analytics ecosystem at a company l
 
 This is a demonstration project for educational purposes.
 
-## 👥 Author
-
-Built as a comprehensive data science project demonstrating end-to-end ML pipeline development, similar to what a Data Scientist / Product Data Scientist at Meta would build for content/engagement optimization.
-
 ---
 
-**Note**: This project uses synthetic data. In a production environment at Meta, this would use real, anonymized platform data with proper privacy and security measures.
 
